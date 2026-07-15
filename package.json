@@ -1,0 +1,33 @@
+{
+  "name": "arquitectura-heaxgonal---demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "tsx main.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jpabloav/Arquitectura-Heaxgonal---Demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jpabloav/Arquitectura-Heaxgonal---Demo/issues"
+  },
+  "homepage": "https://github.com/jpabloav/Arquitectura-Heaxgonal---Demo#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "stripe": "^22.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+  
+}
+
